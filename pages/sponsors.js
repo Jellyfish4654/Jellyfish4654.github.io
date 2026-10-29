@@ -17,7 +17,7 @@ export default function SponsorPage() {
       />
 
       <div>
-        <h2 style={{ marginTop: '20px', marginLeft: '20px', marginBottom: '20px'}}>Interested in sponsoring us?<a href="https://drive.google.com/file/d/1nRX55iIOnMrAASlbHcOoSAWYZVBqE1l3/view" target="_blank" rel="noreferrer noopener"><button style={{margin: '20px'}} className="default-btn">View Sponsor Guide</button></a></h2>
+        <h2 style={{ marginTop: '20px', marginLeft: '20px', marginBottom: '20px'}}>Interested in sponsoring? Check out the guide, then email us!<a href="https://drive.google.com/file/d/10u1IF55yLsT0nBONFSl4YvVHGEWgsEap/view" target="_blank" rel="noreferrer noopener"><button style={{margin: '20px'}} className="default-btn">Sponsor Guide</button></a></h2>
         <h2 className="sponsor-header" style={{ marginTop: '20px', marginLeft: '20px' }}>Tier 3 Sponsors</h2>
         <SponsorTier3 />
         <h2 className="sponsor-header" style={{ marginTop: '20px', marginLeft: '20px' }}>Tier 1 Sponsors</h2>

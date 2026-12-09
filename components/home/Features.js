@@ -39,7 +39,7 @@ const featuresData = [
 const Features = () => {
   return (
     <>
-      <div className="features-area pt-100 pb-70">
+      <div className="features-area pt-100 pb-70" id="features">
         <div className="container">
           <div className="row justify-content-center">
             {featuresData &&

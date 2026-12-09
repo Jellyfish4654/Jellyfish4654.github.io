@@ -9,7 +9,6 @@ const Navbar = () => {
 
   useEffect(() => {
     setCurrentPath(pathname);
-    alert(pathname)
   }, [pathname]);
 
   const [menu, setMenu] = React.useState(true);

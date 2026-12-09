@@ -2805,17 +2805,12 @@ textarea {
 .brand-list {
   display: flex;
   flex-wrap: wrap;
-  margin-right: -5px;
-  margin-left: -5px;
+  margin: 20px 20px 50px;
   width: 100%;
+  gap: 50px;
 
   .single-brand {
-    max-width: 90%;
-    width: 300px;
-    padding-left: 10px;
-    padding-right: 10px;
     display: flex;
-    margin-bottom: 50px;
     align-items: center;
     justify-content: center;
 
@@ -2826,9 +2821,12 @@ textarea {
       text-align: center;
       position: relative;
       transition: $transition;
-      height: 100%;
-      width: 100%;
       font-size: 1.3em;
+
+      img {
+        max-width: 250px;
+        max-height: 180px;
+      }
     }
   }
 }

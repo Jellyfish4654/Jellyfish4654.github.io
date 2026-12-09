@@ -968,13 +968,11 @@
     }
 
     .brand-list {
-        justify-content: center;
-    }
+        //justify-content: center;
 
-    .brand-list .single-brand {
-        -ms-flex: 0 0 33.33%;
-        flex: 0 0 33.33%;
-        max-width: 33.33%;
+        .single-brand {
+            max-width: min(90%, 250px);
+        }
     }
 
     .modal-video-body {

@@ -54,7 +54,7 @@ const sponsorDataSupporterTier = [
     name: "Judi Sausen",
   },
 ];
-const SponsorTier = ({ sponsorData, size}) => (
+const SponsorTier = ({ sponsorData}) => (
   <>
     <div className="brand-area">
       <div className="container">
@@ -68,7 +68,7 @@ const SponsorTier = ({ sponsorData, size}) => (
               key={i}
             >
               <a href={value.url} target="_blank" rel="noopener noreferrer">
-                <img src={value.image} alt={value.name} style={{ maxHeight: size+"%" }}/>
+                <img src={value.image} alt={value.name}/>
               </a>
             </div>
           ) : (
@@ -90,9 +90,9 @@ const SponsorTier = ({ sponsorData, size}) => (
   </>
 );
 
-const SponsorTier3 = () => <SponsorTier sponsorData={sponsorDataTier3} size={100}/>;
-const SponsorTier2 = () => <SponsorTier sponsorData={sponsorDataTier2} size={100}/>;
-const SponsorTier1 = () => <SponsorTier sponsorData={sponsorDataTier1} size={100}/>;
-const SupporterTier = () => <SponsorTier sponsorData={sponsorDataSupporterTier} size={70}/>;
+const SponsorTier3 = () => <SponsorTier sponsorData={sponsorDataTier3}/>;
+const SponsorTier2 = () => <SponsorTier sponsorData={sponsorDataTier2}/>;
+const SponsorTier1 = () => <SponsorTier sponsorData={sponsorDataTier1}/>;
+const SupporterTier = () => <SponsorTier sponsorData={sponsorDataSupporterTier}/>;
 
 export { SponsorTier1, SponsorTier2, SponsorTier3, SupporterTier, sponsorDataTier3, sponsorDataTier2, sponsorDataTier1, sponsorDataSupporterTier};

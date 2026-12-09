@@ -2810,10 +2810,8 @@ textarea {
   width: 100%;
 
   .single-brand {
-    flex: 0 0 24%;
-    width: 200px;
     max-width: 90%;
-    min-width: 300px;
+    width: 300px;
     padding-left: 10px;
     padding-right: 10px;
     display: flex;
@@ -2822,10 +2820,15 @@ textarea {
     justify-content: center;
 
     a {
-      display: block;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       text-align: center;
       position: relative;
       transition: $transition;
+      height: 100%;
+      width: 100%;
+      font-size: 1.3em;
     }
   }
 }

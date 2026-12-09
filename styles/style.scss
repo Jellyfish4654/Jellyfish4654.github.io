@@ -191,10 +191,10 @@ textarea {
   align-items: center;
   justify-content: center;
 
-  background-color: hsl(0 0% 10% / 0.6);
-  backdrop-filter: blur(4px);
+  background-color: hsl(223 80% 30% / 0.8);
+  backdrop-filter: blur(2px);
   box-shadow: 0 0 32px hsl(0 0% 10% / 0.3),
-  inset 0 0 10px hsl(0 0% 40% / 0.5);
+  inset 0 0 10px hsl(223 100% 5% / 0.3);
   border-top: 1px solid hsl(0 0% 80% / 0.3);
   border-bottom: 1px solid hsl(0 0% 50% / 0.3);
   border-radius: 50%;
@@ -206,17 +206,26 @@ textarea {
     opacity: 1;
   }
 
-  &:hover, &:active {
+  &:hover {
     &, * {
       transform: scale(110%);
     }
-    background-color: hsl(0 0% 30% / 0.6);
+    background-color: hsl(223 60% 50% / 0.9);
+  }
+
+  &:active {
+    transition: all 0.1s ease;
+    &, * {
+      transform: scale(90%);
+    }
+    background-color: hsl(223 60% 60% / 0.9);
   }
 
   i {
     color: $white-color;
     transition: all 0.3s ease;
     font-size: 20px;
+    padding-top: 1px;
   }
 }
 

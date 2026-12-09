@@ -1,16 +1,16 @@
 import React, { useState, useEffect } from "react";
-import { useRouter } from "next/router";
+import { usePathname } from 'next/navigation';
 import Link from "next/link";
 import GoogleTag from "../shared/GoogleTag";
 
 const Navbar = () => {
-  // Add active class
+  const pathname = usePathname();
   const [currentPath, setCurrentPath] = useState("");
-  const router = useRouter();
 
   useEffect(() => {
-    setCurrentPath(router.asPath);
-  }, [router]);
+    setCurrentPath(pathname);
+    alert(pathname)
+  }, [pathname]);
 
   const [menu, setMenu] = React.useState(true);
   const toggleNavbar = () => {
@@ -19,7 +19,7 @@ const Navbar = () => {
   useEffect(() => {
     let elementId = document.getElementById("navbar");
     document.addEventListener("scroll", () => {
-      if (window.scrollY > ((router.asPath === "/") ? 150 : 40)) {
+      if (window.scrollY > ((currentPath === "/") ? 150 : 40)) {
         elementId.classList.add("is-sticky");
       } else {
         elementId.classList.remove("is-sticky");
@@ -29,7 +29,7 @@ const Navbar = () => {
     window.addEventListener("scroll", () => {
       setMenu(true)
     })
-  });
+  }, [currentPath]);
 
   const classOne = menu
     ? "collapse navbar-collapse mean-menu"
@@ -70,7 +70,7 @@ const Navbar = () => {
                 <li className="nav-item">
                   <Link
                     href="/"
-                    className={`nav-link ${currentPath == "/" && "active"
+                    className={`nav-link ${currentPath === "/" && "active"
                     }`}
                   >
                     Home 
@@ -81,7 +81,7 @@ const Navbar = () => {
                   <Link
                     href="/about/"
                     className={`nav-link ${
-                      currentPath == "/about/" && "active"
+                      currentPath === "/about/" && "active"
                     }`}
                   >
                     About
@@ -92,7 +92,7 @@ const Navbar = () => {
                   <Link
                     href="/juniorjellies/"
                     className={`nav-link ${
-                      currentPath == "/juniorjellies/" && "active"
+                      currentPath === "/juniorjellies/" && "active"
                     }`}
                   >
                     Junior Jellies 
@@ -114,7 +114,7 @@ const Navbar = () => {
                   <Link
                     href="/sponsors/"
                     className={`nav-link ${
-                      currentPath == "/sponsors/" && "active"
+                      currentPath === "/sponsors/" && "active"
                     }`}
                   >
                     Sponsors
@@ -125,7 +125,7 @@ const Navbar = () => {
                   <Link
                     href="/news/"
                     className={`nav-link ${
-                      currentPath == "/news/" && "active"
+                      currentPath === "/news/" && "active"
                     }`}
                   >
                     News
@@ -136,7 +136,7 @@ const Navbar = () => {
                   <Link
                     href="mailto:bbhsrobotics4654@gmail.com"
                     className={`nav-link ${
-                      currentPath == "email" && "active"
+                      currentPath === "email" && "active"
                     }`}
                   >
                     Contact

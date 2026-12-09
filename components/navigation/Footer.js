@@ -91,7 +91,7 @@ const Footer = () => {
                 // data-aos-delay="400"
               >
                 <Link href="/sponsors/" className="title-link">
-                  <h3>Sponsors</h3>
+                  <h3>Top Sponsors</h3>
                 </Link>
 
                 <div className="footer-sponsors">
@@ -100,12 +100,12 @@ const Footer = () => {
                     {/*bbhsrobotics4654@gmail.com*/}
                   {sponsorDataTier3.map((value) => (
                       <a className="tier3" href={value.url} target="_blank" rel="noopener noreferrer">
-                        <img style={ value.background ? {backgroundColor: "white", borderRadius: "50%"} : {}} src={value.image} alt={value.name} />
+                        <img style={value.background ? {backgroundColor: "white", borderRadius: "50%"} : {}} src={value.imageWhite ? value.imageWhite : value.image} alt={value.name} />
                       </a>
                   ))}
                   {sponsorDataTier2.map((value) => (
                       <a className="tier2" href={value.url} target="_blank" rel="noopener noreferrer">
-                        <img style={ value.background ? {backgroundColor: "white", borderRadius: "50%"} : {}} src={value.image} alt={value.name} />
+                        <img style={value.background ? {backgroundColor: "white", borderRadius: "50%"} : {}} src={value.imageWhite ? value.imageWhite : value.image} alt={value.name} />
                       </a>
                   ))}
 

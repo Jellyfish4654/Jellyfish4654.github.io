@@ -4,7 +4,8 @@ const sponsorDataTier3 = [
   {
     name: "The Glen Schuster Memorial Fund",
     image: "/images/sponsors/schuster.png",
-    background: true,
+    imageWhite: "/images/sponsors/schuster-white.png",
+    background: false,
   },
   // {
   //   name: "Gene Haas Foundation",
@@ -54,7 +55,7 @@ const sponsorDataSupporterTier = [
     name: "Judi Sausen",
   },
 ];
-const SponsorTier = ({ sponsorData}) => (
+const SponsorTier = ({sponsorData, large}) => (
   <>
     <div className="brand-area">
       <div className="container">
@@ -68,7 +69,7 @@ const SponsorTier = ({ sponsorData}) => (
               key={i}
             >
               <a href={value.url} target="_blank" rel="noopener noreferrer">
-                <img src={value.image} alt={value.name}/>
+                <img src={value.image} alt={value.name} style={large ? {maxHeight: "270px"} : {}} />
               </a>
             </div>
           ) : (
@@ -90,7 +91,7 @@ const SponsorTier = ({ sponsorData}) => (
   </>
 );
 
-const SponsorTier3 = () => <SponsorTier sponsorData={sponsorDataTier3}/>;
+const SponsorTier3 = () => <SponsorTier sponsorData={sponsorDataTier3} large/>;
 const SponsorTier2 = () => <SponsorTier sponsorData={sponsorDataTier2}/>;
 const SponsorTier1 = () => <SponsorTier sponsorData={sponsorDataTier1}/>;
 const SupporterTier = () => <SponsorTier sponsorData={sponsorDataSupporterTier}/>;

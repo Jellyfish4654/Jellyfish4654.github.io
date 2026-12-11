@@ -26,7 +26,7 @@ const Footer = () => {
 
                 <ul className="social-icon">
                   <li>
-                    <a href="https://www.instagram.com/jellyfish4654_/" target="_blank">
+                    <a href="https://www.instagram.com/4654jellyfish" target="_blank">
                       <i className="bx bxl-instagram"></i>
                     </a>
                   </li>
